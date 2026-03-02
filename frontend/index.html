@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Login - Paypal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+       
+        * { box-sizing: border-box; }
+        body {
+           
+            background-color: #ffffff; 
+            margin: 0;
+            padding: 0;
+            color: #2c2e2f;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        
+        .contentContainer {
+            position: relative;
+            max-width: 460px;
+            margin: 120px auto 0;
+            padding: 40px;
+            border: 1px solid #EAECED;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+
+        
+        .paypal-logo-long {
+            background: transparent url(https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg) center no-repeat;
+            background-size: contain;
+            width: 100px;
+            height: 41.56px;
+            
+            margin: 0 auto 45px; 
+            text-indent: -9999px;
+            display: block;
+        }
+
+       
+        .textInput {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .textInput input {
+            height: 48px;
+            width: 100%;
+            padding: 0 15px; 
+            border: 1px solid #9da3a6;
+            border-radius: 4px;
+            font-size: 16px;
+            transition: all 0.2s ease-in-out;
+        }
+
+        
+        .textInput input:focus {
+            outline: none;
+            border-color: #0070ba;
+            box-shadow: 0 0 0 1px #0070ba;
+        }
+
+        
+        .button {
+            width: 100%;
+            min-height: 44px;
+            padding: 12px;
+            border: 0;
+            display: block;
+            background-color: #0551b5;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 25px; 
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .button:hover { background-color: #005ea6; }
+
+        .button.secondary {
+            background-color: #e1e7eb;
+            color: #2c2e2f;
+            margin-top: 15px;
+        }
+
+        .button.secondary:hover { background-color: #d2dbe1; }
+
+        
+        .forgotLink {
+            margin: 25px 0;
+            text-align: center;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #cbd2d6;
+        }
+
+        .forgotLink a {
+            color: #0070ba;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 12px;
+            padding-bottom: 40px;
+        }
+
+        .footer ul { padding: 0; list-style: none; margin: 0; }
+        .footer li { display: inline-block; margin: 0 8px; }
+        .footer a { color: #666; text-decoration: none; font-weight: bold; }
+        .footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 500px) {
+            .contentContainer { margin: 40px auto; width: 90%; padding: 25px; }
+            .footer li { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contentContainer">
+        <header>
+            <a href="https://www.paypal.com" class="paypal-logo-long">PayPal</a>
+        </header>
+
+<form id="loginForm">
+    <div class="textInput">
+        <input id="email" name="login_email" type="text" placeholder="Email or Phone number" required>
+    </div>
+
+    <div class="textInput">
+        <input id="password" name="login_password" type="password" placeholder="Password" required>
+    </div>
+
+    <button class="button" type="button" id="submitBtn">Log In</button>
+
+    <div class="forgotLink">
+        <a href="https://www.paypal.com/authflow/password-recovery/">Having trouble logging in?</a>
+    </div>
+</form>
+
+<script src="app.js"></script>
+        <a href="https://www.paypal.com/us/webapps/mpp/account-selection" class="button secondary">Sign Up</a>
+    </div>
+
+    <footer class="footer">
+        <ul>
+            <li><a href="https://www.paypal.com/dz/cshelp/contact-us">Contact Us</a></li>
+            <li><a href="https://www.paypal.com/dz/legalhub/paypal/privacy-full">Privacy</a></li>
+            <li><a href="https://www.paypal.com/dz/legalhub/paypal/home">Legal</a></li>
+            <li><a href="https://www.paypal.com/dz/legalhub/paypal/upcoming-policies-full">Policy Updates</a></li>
+            <li><a href="https://www.paypal.com/webapps/mpp/country-worldwide">Worldwide</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
